@@ -1,6 +1,6 @@
 ## KNOW ME IN 1 MINUTE
 
-# Hi, I'm Bittu 👋
+# Hi, I'm Bittu Shah
 
 Proficient in Software Engineering & Data Science || undergrad in **Computer Science and Engineering** at **NIT Manipur**. Previously worked as a **Software Engineering Intern at JEE Simplified**.
 
